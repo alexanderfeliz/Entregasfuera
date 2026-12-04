@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entregasfuera</title>
+<meta name="theme-color" content="#173754"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="c">
+<h2>Registro de Entregas</h2>
+<label>Ficha</label>
+<select id="ficha">
+<option>F00</option><option>F07</option><option>F11</option><option>F15</option><option>F24</option><option>F42</option><option>F00X</option>
+</select>
+<label>Monto</label>
+<input id="monto" type="number" step="0.01" min="0.01" inputmode="decimal" placeholder="0.00">
+<button id="calcular" type="button">Calcular</button>
+<div class="r">
+<p>Empresa (70%): <b id="empresa">RD$0.00</b></p>
+<p>Chofer (20%): <b id="chofer">RD$0.00</b></p>
+<p>Cobrador (10%): <b id="cobrador">RD$0.00</b></p>
+</div>
+<div class="acciones"><button id="guardar">Guardar</button><button id="limpiar" type="button">Limpiar</button></div>
+<hr><h3>Registros</h3><div id="lista"></div>
+</div><script src="app.js"></script></body></html>

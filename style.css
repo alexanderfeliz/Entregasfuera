@@ -1,0 +1,8 @@
+body{font-family:Arial;background:#f2f2f2;margin:0}
+.c{max-width:420px;margin:auto;background:#fff;padding:20px;min-height:100vh}
+input,select,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#0d6efd;color:#fff;border:0;border-radius:6px;cursor:pointer}
+.r{background:#eef5ff;padding:10px;border-radius:6px;margin:10px 0}
+.item{border-bottom:1px solid #ddd;padding:8px 0}
+.small{font-size:12px;color:#666}
+.acciones{display:flex;gap:10px}.acciones button{flex:1}#guardar{background:#247447}#limpiar{background:#536273}input,select,button{font-size:16px}h2{color:#173754}button{min-height:46px}
